@@ -8,7 +8,7 @@ My games:
 
 | | |
 |---|---|
-| ![](img/thumb_innards.webp) | **Innards**<br>coming May 2027<br><br>clay-like deranged hyperbolic hack & slash; non-Euclidean Spyro. Base game free. (Win, Linux).<br>[steam](https://store.steampowered.com/app/5315070/Innards/) [itch](https://cancrizans.itch.io/anura) [discord](https://discord.gg/ngnPh2MaHv)|
+| ![](img/thumb_innards.webp) | **Innards**<br>coming May 2027<br><br>clay-like deranged hyperbolic hack & slash; non-Euclidean Spyro. Base game free. (Win, Linux).<br>[steam](https://store.steampowered.com/app/5315070/Innards/) [itch](https://cancrizans.itch.io/innards) [discord](https://discord.gg/ngnPh2MaHv)|
 | ![](img/thumb_anura.webp) | **Anura: a parasite**<br>Aug 2026<br><br>schizo-psychopathic pitch-black visual novel. Free. (Web, Win).<br>[itch](https://cancrizans.itch.io/anura) [playthrough](https://www.youtube.com/watch?v=Dc8-Ct4E5-g)|
 | ![](img/thumb_tokonoma.webp) | **Tokonoma**<br>Jan 2025<br><br>abstract strategy game. Free. (Web, Win).<br>[itch](https://cancrizans.itch.io/tokonoma)|
 | ![](img/thumb_psilosybil.webp) | **Psilosybil**<br>Oct 2024<br><br>brutal classic 3d platfomer. (Win).<br>[steam](https://store.steampowered.com/app/1696720/PsiloSybil/) [discord](https://discord.gg/rgjZJPs)|
