@@ -6,20 +6,34 @@ I am 100% of **bad_vertex** - @[BadVertexDev](https://x.com/BadVertexDev) on xit
 
 My games:
 
-- coming May 2027 | [Innards](https://store.steampowered.com/app/5315070/Innards/) clay-like deranged hyperbolic hack & slash; non-Euclidean Spyro. Base game free. Available also [on itch.io](https://cancrizans.itch.io/innards) for the time being. (Win, Linux)
+| | |
+|---|---|
+| ![](img/thumb_innards.webp) | **Innards**<br>coming May 2027<br><br>clay-like deranged hyperbolic hack & slash; non-Euclidean Spyro. Base game free. (Win, Linux).<br>[steam](https://store.steampowered.com/app/5315070/Innards/) [itch](https://cancrizans.itch.io/anura) [discord](https://discord.gg/ngnPh2MaHv)|
+| ![](img/thumb_anura.webp) | **Anura: a parasite**<br>Aug 2026<br><br>schizo-psychopathic pitch-black visual novel. Free. (Web, Win).<br>[itch](https://cancrizans.itch.io/anura) [playthrough](https://www.youtube.com/watch?v=Dc8-Ct4E5-g)|
+| ![](img/thumb_tokonoma.webp) | **Tokonoma**<br>Jan 2025<br><br>abstract strategy game. Free. (Web, Win).<br>[itch](https://cancrizans.itch.io/tokonoma)|
+| ![](img/thumb_psilosybil.webp) | **Psilosybil**<br>Oct 2024<br><br>brutal classic 3d platfomer. (Win).<br>[steam](https://store.steampowered.com/app/1696720/PsiloSybil/) [discord](https://discord.gg/rgjZJPs)|
+
+<!-- - coming May 2027 | [Innards](https://store.steampowered.com/app/5315070/Innards/) clay-like deranged hyperbolic hack & slash; non-Euclidean Spyro. Base game free. Available also [on itch.io](https://cancrizans.itch.io/innards) for the time being. (Win, Linux)
 - Aug 2026 | [Anura: a parasite](https://cancrizans.itch.io/anura) schizo-psychopathic pitch-black visual novel. Free. (Web, Win)
 - Jan 2025 | [Tokonoma](https://cancrizans.itch.io/tokonoma) abstract strategy game. Free. (Web, Win)
-- Oct 2024 | [Psilosybil](https://store.steampowered.com/app/1696720/PsiloSybil/) brutal classic 3d platfomer. (Win)
+- Oct 2024 | [Psilosybil](https://store.steampowered.com/app/1696720/PsiloSybil/) brutal classic 3d platfomer. (Win) -->
 
 
 ## music
 
 I publish most of my music under the name [cancrizans canon on bandcamp](https://cancrizans.bandcamp.com/).
 
-- Aug 2026 | ["Acquired Tastes"](https://cancrizans.bandcamp.com/album/acquired-tastes) soundtrack for [Anura](https://cancrizans.itch.io/anura).
+| | |
+|---|---|
+| ![](img/thumb_acquired_tastes.webp) | **Acquired Tastes** <br> Aug 2026 <br><br> soundtrack for [Anura](https://cancrizans.itch.io/anura). Nostalgic cannibalistic ambient <br>[bc](https://cancrizans.bandcamp.com/album/acquired-tastes) [yt](https://www.youtube.com/watch?v=iRS9AFL1bAw)|
+| ![](img/thumb_qamaq.webp) | **QAMAQ** <br> Jun 2026 <br><br> microtonal experiments in 24EDO. Meditations on radiotherapy <br>[bc](https://cancrizans.bandcamp.com/album/qamaq) [yt](https://www.youtube.com/watch?v=FH0LiAN12Kk) |
+| ![](img/thumb_segmentations_fault.webp) | **Segmentation's Fault** <br> May 2026 <br><br> soundtrack for a friend's [visual novel](https://puapka.itch.io/half-lucy-d). Saccharine electronic <br>[bc](https://cancrizans.bandcamp.com/album/segmentations-fault) [yt](https://www.youtube.com/watch?v=ToStDGY-zdc)|
+| ![](img/thumb_ii_vi.webp) | **II VI** <br> Oct 2025 <br><br> soundtrack for a friend's [visual novel](https://puapka.itch.io/imagine-images-venomous-imagery). Variations on a theme <br>[bc](https://cancrizans.bandcamp.com/album/ii-vi) [yt](https://www.youtube.com/watch?v=GDufGcjPPWA) |
+
+<!-- - Aug 2026 | ["Acquired Tastes"](https://cancrizans.bandcamp.com/album/acquired-tastes) soundtrack for [Anura](https://cancrizans.itch.io/anura).
 - Jun 2026 | ["QAMAQ"](https://cancrizans.bandcamp.com/album/qamaq) microtonal experiments in 24EDO.
 - May 2026 | ["Segmentation's Fault"](https://cancrizans.bandcamp.com/album/segmentations-fault), soundtrack for a friend's [visual novel](https://puapka.itch.io/half-lucy-d)
-- Oct 2025 | ["II VI"](https://cancrizans.bandcamp.com/album/ii-vi), soundtrack for a friend's [visual novel](https://puapka.itch.io/imagine-images-venomous-imagery)
+- Oct 2025 | ["II VI"](https://cancrizans.bandcamp.com/album/ii-vi), soundtrack for a friend's [visual novel](https://puapka.itch.io/imagine-images-venomous-imagery) -->
 
 I also have these videogame OST as yt playlists:
 
@@ -31,7 +45,7 @@ I also have these videogame OST as yt playlists:
 
 [gutta](https://github.com/cancrizans/gutta) is a minimalist, modular static site builder for webcomics.
 
-[HYCOL](https://cancrizans.github.io/hycol/) is an experimental color space and color theory model based on hyperbolic geometry of chrominances.
+[HYCOL](hycol/) is an experimental color space and color theory model based on hyperbolic geometry of chrominances.
 
 ## ai policy
 
