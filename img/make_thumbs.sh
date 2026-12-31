@@ -1,5 +1,5 @@
 set -e
-for title in acquired_tastes ii_vi qamaq segmentations_fault anura innards tokonoma psilosybil; 
+for title in acquired_tastes ii_vi qamaq segmentations_fault anura innards tokonoma psilosybil makenomistakes; 
 do
     src=img/big_${title}.*
 

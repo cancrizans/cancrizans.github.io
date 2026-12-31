@@ -27,6 +27,7 @@ I publish most of my music under the name [cancrizans canon on bandcamp](https:/
 
 | | |
 |---|---|
+| ![](img/thumb_makenomistakes.webp) | **Make No Mistakes** <br> Dec 2026 <br><br> human music. Tribute to Wikipedia and human knowledge. <br>[bc](https://cancrizans.bandcamp.com/album/make-no-mistakes) [yt](https://www.youtube.com/watch?v=dUYPUxX9JR4)|
 | ![](img/thumb_acquired_tastes.webp) | **Acquired Tastes** <br> Aug 2026 <br><br> soundtrack for [Anura](https://cancrizans.itch.io/anura). Nostalgic cannibalistic ambient <br>[bc](https://cancrizans.bandcamp.com/album/acquired-tastes) [yt](https://www.youtube.com/watch?v=iRS9AFL1bAw)|
 | ![](img/thumb_qamaq.webp) | **QAMAQ** <br> Jun 2026 <br><br> microtonal experiments in 24EDO. Meditations on radiotherapy <br>[bc](https://cancrizans.bandcamp.com/album/qamaq) [yt](https://www.youtube.com/watch?v=FH0LiAN12Kk) |
 | ![](img/thumb_segmentations_fault.webp) | **Segmentation's Fault** <br> May 2026 <br><br> soundtrack for a friend's [visual novel](https://puapka.itch.io/half-lucy-d). Saccharine electronic <br>[bc](https://cancrizans.bandcamp.com/album/segmentations-fault) [yt](https://www.youtube.com/watch?v=ToStDGY-zdc)|

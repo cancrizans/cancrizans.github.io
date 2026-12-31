@@ -1,2 +1,7 @@
 img/big_*
 bad_vertex/
+
+blog/.DS_Store
+blog/node_modules
+blog/dist
+blog/tmp
